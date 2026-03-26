@@ -1,0 +1,93 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #0f2a15, #1e3b1e);
+    color: white;
+}
+
+header {
+    text-align: center;
+    padding: 40px;
+    background: #021705;
+}
+
+header h1 {
+    font-size: 40px;
+    color: #a0ff83;
+}
+
+header p {
+    color: #85ff85;
+}
+
+section {
+    padding: 40px;
+    max-width: 900px;
+    margin: auto;
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #2df147;
+}
+
+/* CARD PRINCIPAL */
+.card {
+    background: #1a5724;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 20px;
+    transition: 0.4s;
+    overflow: hidden;
+    cursor: pointer;
+    max-width: 600px;
+}
+
+/* HOVER (ANIMAÇÃO) */
+.card:hover {
+    transform: scale(1.08);
+    background: #335533;
+}
+
+/* CONTEÚDO ESCONDIDO */
+.conteudo-extra {
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    transition: all 0.6s ease;
+}
+
+/* MOSTRAR AO PASSAR O MOUSE */
+.card:hover .conteudo-extra {
+    max-height: 1000px;
+    opacity: 1;
+}
+
+/* IMAGEM AJUSTADA */
+.conteudo-extra img {
+    width: 250px;
+    display: block;
+    margin: 15px auto;
+    border-radius: 12px;
+}
+
+/* TEXTO */
+.conteudo-extra p {
+    margin-top: 10px;
+    color: #cbd5f5;
+    font-size: 15px;
+    line-height: 1.5;
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #071702;
+    color: #64748b;
+}
